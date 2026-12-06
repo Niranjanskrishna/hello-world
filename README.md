@@ -1,2 +1,2 @@
 # hello-world
-starting my github journey
+i am Niranjan
